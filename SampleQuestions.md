@@ -26,3 +26,7 @@
 3. **Die zwei obersten Elemente in `<html>`:** `<head>` und `<body>`.
 4. **Text hervorheben:** Mit `<em>...</em>` (semantische Betonung), im Browser standardmäßig kursiv dargestellt.
 5. **Wichtigen Text auszeichnen:** Mit `<strong>...</strong>` (starke Wichtigkeit), im Browser standardmäßig fett dargestellt.[cite: 1, 2, 3, 7, 8]
+
+## GitHub
+
+<https://github.com/SamiStan/basic-web-techniques>
