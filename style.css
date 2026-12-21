@@ -61,3 +61,37 @@ table.collapsed-table td {
   border: 1px solid #ff0000;
   border-radius: 8px;
 }
+
+/* Box Model */
+.box {
+  padding: 16px;
+  border: 1px solid #cbd5e1;
+  margin: 12px 0;
+}
+
+/* Klassen & IDs */
+.highlight {
+  background-color: #fef08a;
+}
+
+p.highlight {
+  font-weight: bold;
+}
+
+#special {
+  color: #1d4ed8;
+}
+
+div#header {
+  padding: 20px;
+}
+
+/* Floating */
+.float-left {
+  float: left;
+  margin-right: 12px;
+}
+
+.clear-both {
+  clear: both;
+}

@@ -116,6 +116,33 @@
 2. `border: 1px solid #ff0000; border-radius: 8px;`
 3. `border-collapse: collapse;`
 
+## Advanced CSS (Antworten)
+
+### Box Model
+
+1. **Eigenschaften von Block-Elementen:** Beginnen immer in einer neuen Zeile, nehmen die gesamte verfügbare Breite ein und akzeptieren Breite, Höhe sowie Abstände (`margin`, `padding`).
+2. **Eigenschaften von Inline-Elementen:** Beginnen nicht in einer neuen Zeile, nehmen nur so viel Breite wie nötig ein und akzeptieren in der Regel keine explizite Breite/Höhe (sowie keine vertikalen `margin`-Abstände).
+3. **Was ist `margin` und wo liegt es?** Der Außenabstand eines Elements. Er liegt ganz außen, außerhalb der `border` (Rahmen), und schafft Abstand zu benachbarten Elementen.
+4. **Was ist `padding` und wie unterscheidet es sich von `margin`?** Der Innenabstand zwischen dem Inhalt (`content`) und dem Rahmen (`border`). Im Gegensatz zu `margin` liegt `padding` innerhalb der Box und übernimmt die Hintergrundfarbe des Elements.
+
+### Classes and IDs
+
+1. **Selektor für eine Klasse:** `.klassenname`
+2. **Selektor für ein bestimmtes HTML-Element mit einer Klasse:** `p.klassenname`
+3. **Selektor für eine ID:** `#idname`
+4. **Selektor für ein bestimmtes HTML-Element mit einer ID:** `div#idname`
+5. **Start-Tag mit Klasse:** `<p class="klassenname">`
+6. **Start-Tag mit ID:** `<div id="idname">`
+7. **Klassen – ein oder mehrere Elemente?** Eines oder **mehrere** Elemente.
+8. **IDs – ein oder mehrere Elemente?** Genau **ein** eindeutiges Element.
+9. **Wie oft dürfen Klassen / IDs pro Seite vorkommen?** Klassen dürfen **beliebig oft** vorkommen, eine ID sollte pro Seite **nur einmal** vergeben werden.
+
+### Floating
+
+1. **Nach links floaten:** `float: left;`
+2. **Floating beenden:** Für eine bestimmte Richtung `clear: left;` oder `clear: right;`, für alle Richtungen `clear: both;`.
+
+
 ## GitHub
 
 <https://github.com/SamiStan/basic-web-techniques>
