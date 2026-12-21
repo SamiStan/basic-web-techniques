@@ -2,8 +2,8 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <meta name="description" content="Basic HTML and CSS Cheat Sheet" />
-    <title>Basic Web Techniques - HTML &amp; CSS Cheat Sheet</title>
+    <meta name="description" content="Basic Web Techniques Cheat Sheet - HTML, CSS, Lists and Tables" />
+    <title>Basic Web Techniques - Cheat Sheet</title>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
@@ -11,78 +11,88 @@
       <h1>Basic Web Techniques Cheat Sheet</h1>
 
       <section>
-        <h2>HTML Basics &amp; Structure</h2>
-        <p>
-          <strong>DOCTYPE</strong> &lt;!DOCTYPE html&gt; — Declares HTML5 standards mode[cite: 9, 10].
-        </p>
-        <p>
-          <strong>html</strong> &lt;html lang="en"&gt; ... &lt;/html&gt; — Root element wrapping the document[cite: 9, 10].
-        </p>
-        <p>
-          <strong>head</strong> &lt;head&gt; ... &lt;/head&gt; — Metadata, <em>title</em>, <em>meta</em>, and stylesheet links[cite: 9, 10, 17].
-        </p>
-        <p>
-          <strong>body</strong> &lt;body&gt; ... &lt;/body&gt; — Visible page content[cite: 9, 10].
-        </p>
-        <p>
-          <strong>article &amp; section</strong> &lt;article&gt;, &lt;section&gt; — Semantic structural containers; headings run from &lt;h1&gt; to &lt;h6&gt;[cite: 9, 10, 11].
-        </p>
-        <p>
-          <strong>p &amp; br</strong> &lt;p&gt; for paragraphs; prefer new paragraphs over &lt;br&gt; (only rare line breaks)[cite: 11, 17].
-        </p>
-        <p>
-          <strong>Comments</strong> &lt;!-- comment --&gt; — Notes ignored by the browser[cite: 17].
-        </p>
-        <p>
-          <strong>Void elements</strong> (W3C spec; handout also mentions "empty elements") — No closing tag, e.g. &lt;meta&gt;, &lt;link&gt;, &lt;img&gt;, &lt;br&gt;[cite: 11, 14, 17].
-        </p>
-        <p>
-          <strong>a</strong> &lt;a href="target.html"&gt;Link&lt;/a&gt; — Hyperlink to another document or location[cite: 11, 17].
-        </p>
-        <p>
-          <strong>img</strong> &lt;img src="img/photo.png" alt="Description" /&gt; — Embeds an image with fallback alt text[cite: 11, 17].
-        </p>
+        <h2>Web &amp; HTML Basics</h2>
+        <dl>
+          <dt><code>&lt;!DOCTYPE html&gt;</code></dt>
+          <dd>Declares HTML5 standards mode.</dd>
+
+          <dt><code>&lt;html lang="en"&gt;</code></dt>
+          <dd>Root element containing <code>&lt;head&gt;</code> and <code>&lt;body&gt;</code>.</dd>
+
+          <dt><code>&lt;head&gt;</code></dt>
+          <dd>Metadata container (<code>&lt;meta&gt;</code>, <code>&lt;title&gt;</code>, <code>&lt;link&gt;</code>).</dd>
+
+          <dt><code>&lt;body&gt;</code></dt>
+          <dd>Visible content of the document.</dd>
+
+          <dt><code>&lt;em&gt;</code> &amp; <code>&lt;strong&gt;</code></dt>
+          <dd>Semantic emphasis (typically italic) and strong importance (typically bold).</dd>
+
+          <dt>Void elements</dt>
+          <dd>Elements without a closing tag (e.g. <code>&lt;meta&gt;</code>, <code>&lt;link&gt;</code>, <code>&lt;img&gt;</code>).</dd>
+        </dl>
       </section>
 
       <section>
-        <h2>CSS Syntax, Colors, Backgrounds, Text &amp; Fonts</h2>
-        <p>
-          <strong>Rule syntax</strong> <code>selector { property: value; }</code> — Declarations end with semicolons; comments use /* ... */[cite: 12, 13, 17].
-        </p>
-        <p>
-          <strong>Applying CSS</strong> Inline (<em>style</em> attribute), Internal (&lt;style&gt; in &lt;head&gt;), External (&lt;link rel="stylesheet" href="style.css"&gt; — preferred)[cite: 13, 14].
-        </p>
-        <p>
-          <strong>Colors</strong> Named colors (e.g. <em>blue</em>) or hexadecimal values (e.g. <em>#1e40af</em>)[cite: 12, 17].
-        </p>
-        <p>
-          <strong>Backgrounds</strong> <em>background-color</em>, <em>background-image</em>, repeat modes, fixed attachment[cite: 16, 17].
-        </p>
-        <p>
-          <strong>Text</strong> <em>color</em>, <em>text-align</em>, <em>text-decoration</em>, <em>text-transform</em>[cite: 16, 17].
-        </p>
-        <p>
-          <strong>Fonts</strong> Serif vs. sans-serif, <em>font-family</em>, <em>font-style</em>, <em>font-size</em> (px, em), <em>font-weight</em>[cite: 16, 17].
-        </p>
+        <h2>HTML Lists</h2>
+        <dl>
+          <dt><code>&lt;ul&gt;</code></dt>
+          <dd>Unordered list (bulleted) containing <code>&lt;li&gt;</code> items.</dd>
+
+          <dt><code>&lt;ol&gt;</code></dt>
+          <dd>Ordered list (numbered/lettered/Roman) containing <code>&lt;li&gt;</code> items.</dd>
+
+          <dt><code>&lt;dl&gt;</code>, <code>&lt;dt&gt;</code>, <code>&lt;dd&gt;</code></dt>
+          <dd>Description list, term (definition term), and description details.</dd>
+
+          <dt>Nested lists</dt>
+          <dd>Place a <code>&lt;ul&gt;</code>, <code>&lt;ol&gt;</code>, or <code>&lt;dl&gt;</code> inside an <code>&lt;li&gt;</code>.</dd>
+        </dl>
       </section>
 
       <section>
-        <h2>CSS Combinators &amp; Pseudo-Classes</h2>
-        <p>
-          <strong>Descendant</strong> <code>div p</code> — Any nested &lt;p&gt; inside &lt;div&gt;[cite: 14].
-        </p>
-        <p>
-          <strong>Child</strong> <code>div &gt; p</code> — Direct &lt;p&gt; child of &lt;div&gt;[cite: 14].
-        </p>
-        <p>
-          <strong>Adjacent sibling</strong> <code>h1 + p</code> — First &lt;p&gt; immediately after &lt;h1&gt;[cite: 14].
-        </p>
-        <p>
-          <strong>General sibling</strong> <code>h1 ~ p</code> — All following &lt;p&gt; siblings after &lt;h1&gt;[cite: 14, 15].
-        </p>
-        <p>
-          <strong>Pseudo-classes</strong> State/position selectors such as <code>:hover</code>, <code>:focus</code>, <code>:first-child</code>, <code>:nth-child(n)</code>[cite: 15, 17].
-        </p>
+        <h2>CSS for Lists</h2>
+        <dl>
+          <dt><code>list-style-type</code></dt>
+          <dd>Marker style, e.g. <code>disc</code>, <code>circle</code>, <code>square</code>, <code>none</code>, <code>decimal</code>, <code>upper-roman</code>.</dd>
+
+          <dt><code>list-style-image</code></dt>
+          <dd>Uses an image URL as bullet marker (e.g. <code>url("my-bullet.png")</code>).</dd>
+
+          <dt><code>list-style-position</code></dt>
+          <dd>Places markers <code>inside</code> or <code>outside</code> the list item text flow.</dd>
+        </dl>
+      </section>
+
+      <section>
+        <h2>HTML Tables</h2>
+        <dl>
+          <dt><code>&lt;table&gt;</code> &amp; <code>&lt;caption&gt;</code></dt>
+          <dd>Table container and optional descriptive title.</dd>
+
+          <dt><code>&lt;thead&gt;</code>, <code>&lt;tbody&gt;</code>, <code>&lt;tfoot&gt;</code></dt>
+          <dd>Header, body, and footer row groups.</dd>
+
+          <dt><code>&lt;tr&gt;</code>, <code>&lt;th&gt;</code>, <code>&lt;td&gt;</code></dt>
+          <dd>Table row, header cell, and data cell.</dd>
+
+          <dt><code>colspan</code> &amp; <code>rowspan</code></dt>
+          <dd>Attributes letting a cell span multiple columns or rows.</dd>
+        </dl>
+      </section>
+
+      <section>
+        <h2>CSS for Tables &amp; Borders</h2>
+        <dl>
+          <dt><code>border-collapse: collapse;</code></dt>
+          <dd>Merges adjacent cell borders into a single line.</dd>
+
+          <dt><code>border</code> &amp; <code>border-radius</code></dt>
+          <dd>Sets width, style (<code>solid</code>, <code>dotted</code>), color, and rounded corners.</dd>
+
+          <dt><code>tr:nth-child(even)</code></dt>
+          <dd>Pseudo-class for alternating (striped) row backgrounds.</dd>
+        </dl>
       </section>
     </article>
   </body>
