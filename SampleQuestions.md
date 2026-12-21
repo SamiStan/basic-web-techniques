@@ -25,7 +25,45 @@
 2. **Bedeutung von `<!DOCTYPE html>`:** Dokumenttyp-Deklaration, die dem Browser vorgibt, im HTML5-Standards-Modus zu rendern.
 3. **Die zwei obersten Elemente in `<html>`:** `<head>` und `<body>`.
 4. **Text hervorheben:** Mit `<em>...</em>` (semantische Betonung), im Browser standardmäßig kursiv dargestellt.
-5. **Wichtigen Text auszeichnen:** Mit `<strong>...</strong>` (starke Wichtigkeit), im Browser standardmäßig fett dargestellt.[cite: 1, 2, 3, 7, 8]
+5. **Wichtigen Text auszeichnen:** Mit `<strong>...</strong>` (starke Wichtigkeit), im Browser standardmäßig fett dargestellt.
+
+# Listen und Tabellen (Antworten)
+
+## HTML für Listen
+
+1. Start-Tags:
+   - Geordnete Liste: `<ol>`
+   - Ungeordnete Liste: `<ul>`
+   - Beschreibungsliste: `<dl>`
+   - Listeneintrag: `<li>`
+   - Beschreibungsbegriff: `<dt>`
+   - Beschreibungswert: `<dd>`
+
+## CSS für Listen
+
+1. `list-style-type: square;`
+2. `list-style-image: url("my-bullet.png");`
+3. `list-style-type: upper-roman;`
+4. `list-style-position: inside;`
+5. `list-style-position: outside;`
+
+## HTML für Tabellen
+
+1. Start-Tags:
+   - Tabelle: `<table>`
+   - Tabellenzeile: `<tr>`
+   - Tabellenkopf: `<thead>`
+   - Kopfzelle: `<th>`
+   - Tabellenkörper: `<tbody>`
+   - Datenzelle: `<td>`
+   - Tabellenfuß: `<tfoot>`
+   - Fußzelle: `<td>` (bzw. `<th>`, kein eigenes Tag für Fußzellen)
+
+## CSS für Tabellen
+
+1. `border: 1px dotted #000000;`
+2. `border: 1px solid #ff0000; border-radius: 8px;`
+3. `border-collapse: collapse;`
 
 ## GitHub
 

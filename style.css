@@ -1,7 +1,5 @@
-/* Basis-Layout & Typografie */
 body {
   font-family: Arial, Helvetica, sans-serif;
-  font-size: 16px;
   line-height: 1.5;
   color: #1f2937;
   background-color: #f8fafc;
@@ -10,55 +8,56 @@ body {
 }
 
 article {
-  max-width: 820px;
+  max-width: 860px;
   margin: 0 auto;
   background-color: #ffffff;
   padding: 24px;
   border: 1px solid #cbd5e1;
 }
 
-h1 {
-  color: #0f172a;
-  text-align: left;
-  margin-top: 0;
+dl {
+  margin: 0;
 }
 
-/* Kombinatoren: Abschnitte und Absätze */
-section {
-  margin-top: 24px;
+dt {
+  font-weight: bold;
+  margin-top: 10px;
 }
 
-section > h2 {
-  color: #1d4ed8;
-  border-bottom: 1px solid #e2e8f0;
-  padding-bottom: 4px;
+dd {
+  margin-left: 20px;
 }
 
-section p {
-  margin: 8px 0;
+/* Beispiele aus dem Assignment */
+ul.square-list {
+  list-style-type: square;
+  list-style-position: outside;
 }
 
-h2 + p {
-  font-weight: 500;
+ul.image-list {
+  list-style-image: url("my-bullet.png");
+  list-style-position: inside;
 }
 
-/* Inline-Code & Hervorhebungen */
-code {
-  font-family: "Courier New", Courier, monospace;
-  background-color: #f1f5f9;
-  padding: 2px 5px;
+ol.roman-list {
+  list-style-type: upper-roman;
 }
 
-a {
-  color: #0369a1;
-  text-decoration: none;
+table.collapsed-table {
+  border-collapse: collapse;
 }
 
-/* Pseudo-Klassen */
-a:hover {
-  text-decoration: underline;
+table.collapsed-table th,
+table.collapsed-table td {
+  border: 1px solid #000000;
+  padding: 6px 10px;
 }
 
-p:first-child {
-  color: #334155;
+.dotted-box {
+  border: 1px dotted #000000;
+}
+
+.red-rounded-box {
+  border: 1px solid #ff0000;
+  border-radius: 8px;
 }
