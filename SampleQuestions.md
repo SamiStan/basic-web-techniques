@@ -27,6 +27,57 @@
 4. **Text hervorheben:** Mit `<em>...</em>` (semantische Betonung), im Browser standardmäßig kursiv dargestellt.
 5. **Wichtigen Text auszeichnen:** Mit `<strong>...</strong>` (starke Wichtigkeit), im Browser standardmäßig fett dargestellt.
 
+# Reading Assignment 2: WWW and HTML – Antworten
+
+## HTML
+
+1. **Komponenten eines HTML-Elements:** Start-Tag (optional mit Attributen), Inhalt (Text oder verschachtelte Elemente) und End-Tag (außer bei Void-Elementen).
+2. **Void Elements & Schreibweise:** Elemente ohne End-Tag und ohne Inhalt (z. B. `<meta>`, `<link>`, `<img>`, `<br>`), im HTML5-Stil als `<br>` / `<img src="Team.jpg" alt="Team">` (oder `<br />` im XHTML-/Handout-Stil).
+3. **Attribute:** Name-Wert-Paare im Start-Tag (z. B. `lang="en"`, `href="..."`, `src="..."`, `alt="..."`), die Zusatzinfos liefern.
+4. **HTML5-DOCTYPE:** `<!DOCTYPE html>`
+5. **Syntaktisch korrekte Beispiele:**
+   - **Article:** `<article>...</article>`
+   - **Body:** `<body>...</body>`
+   - **Line break:** `<br>` (bzw. `<br />`)
+   - **Headings:** `<h1>...</h1>` bis `<h6>...</h6>`
+   - **Head (Meta-Bereich):** `<head>...</head>`
+   - **Top-Level-Element:** `<html lang="en">...</html>`
+   - **Bild `Team.jpg`:** `<img src="Team.jpg" alt="Team">`
+   - **Paragraph:** `<p>...</p>`
+   - **Section:** `<section>...</section>`
+   - **Titelzeile:** `<title>Seitentitel</title>`
+   - **Link:** `<a href="seite.html">Linktext</a>`
+   - **Kommentar:** `<!-- Kommentar -->`
+   - **Head mit Title & Meta:**
+
+     ```html
+     <head>
+       <meta charset="utf-8">
+       <title>Titel</title>
+     </head>
+     ```
+
+## CSS
+
+1. **Komponenten einer CSS-Regel:** Selector (z. B. `h1`), geschweifte Klammern `{ ... }` und Declaration Block mit einer oder mehreren Declarations (`property: value;` – Eigenschaft und Wert, getrennt durch `:`, beendet mit `;`).
+2. **Kombinatoren:**
+   - Direct child: `div > p`
+   - Descendant: `div p`
+   - Adjacent sibling: `h1 + p`
+   - General sibling: `h1 ~ p`
+3. **Farben:** Farbname (`red`, `navy`) oder Hex-Notation (`#ff0000`, `#1e40af`).
+4. **Color & Background Color:** `color: #111827;` und `background-color: #f8fafc;`
+5. **Pseudo-Klassen für `<a>`:** `:link`, `:visited`, `:hover`, `:active` (Merkhilfe: LVHA).
+6. **Background Image:** `background-image: url("bg.png");`
+7. **Text Alignment:** `text-align: left;` / `right;` / `center;` / `justify;`
+8. **Text Decoration:** `text-decoration: overline;` / `underline;` / `line-through;`
+9. **Text Transformation:** `text-transform: uppercase;` / `lowercase;` / `capitalize;`
+10. **Serif vs. Sans-serif:** Serifenschriften haben kleine Abschlussstriche („Füße“, z. B. Times New Roman), Sans-Serif-Schriften haben glatte Enden ohne Serifen (z. B. Arial, Helvetica).
+11. **Font Families:** `font-family: Arial, Helvetica, sans-serif;`
+12. **Font Style:** `font-style: normal;` und `font-style: italic;`
+13. **Font Sizes:** `font-size: 16px;` (auch `rem`, `em`, `%`)
+14. **Font Weights:** `font-weight: normal;` / `bold;` (oder numerisch wie `400`, `700`)
+
 # Listen und Tabellen (Antworten)
 
 ## HTML für Listen
